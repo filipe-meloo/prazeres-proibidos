@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CMU_TP_8210187</string>
+    <string name="name_label">Nome</string>
+    <string name="sign_in_button">Entrar</string>
+    <string name="sign_up_button">Registar</string>
+    <string name="sign_up_text">Não tem uma conta? Registe-se</string>
+    <string name="sign_in_error">Login falhado.</string>
+    <string name="sign_up_error">Registo falhado.</string>
+    <string name="back_button">Voltar</string>
+    <string name="profile_sign_out_button">Sair</string>
+    <string name="restaurant_details_title">Detalhes do Restaurante</string>
+    <string name="submit_review">Submeter Avaliação</string>
+    <string name="restaurant_not_found">Restaurante não encontrado</string>
+    <string name="restaurant">Restaurante</string>
+    <string name="share">Partilhar</string>
+    <string name="shared_via">Partilhado pela aplicação de CMU</string>
+    <string name="no_reviews_available">Sem reviews</string>
+    <string name="recent">Recente</string>
+    <string name="highest_rating">Pontuação Maior</string>
+    <string name="lowest_rating">Pontuação Menor</string>
+    <string name="address">Endereço</string>
+    <string name="rating">Avaliação</string>
+    <string name="leaderboard_position">Posição na Leaderboard</string>
+    <string name="english">Inglês</string>
+    <string name="portuguese">Português</string>
+    <string name="closest_restaurant">Restaurante Mais Perto</string>
+    <string name="home_screen_title">Página Inicial</string>
+    <string name="maps_screen_title">Mapa</string>
+</resources>

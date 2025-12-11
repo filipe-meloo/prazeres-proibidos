@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">CMU_TP_8210187</string>
+    <string name="name_label">Name</string>
+    <string name="email_label" translatable="false">Email</string>
+    <string name="password_label" translatable="false">Password</string>
+    <string name="sign_in_button">Sign In</string>
+    <string name="sign_up_button">Sign Up</string>
+    <string name="sign_up_text">Don\'t have an account? Sign Up</string>
+    <string name="sign_in_error">Sign-in failed.</string>
+    <string name="sign_up_error">Sign-up failed.</string>
+    <string name="back_button">Back</string>
+    <string name="profile_sign_out_button">Sign Out</string>
+    <string name="restaurant_details_title">Restaurant Details</string>
+    <string name="submit_review">Submit Review</string>
+    <string name="restaurant_not_found">Restaurant not found</string>
+    <string name="restaurant">Restaurant</string>
+    <string name="share">Share</string>
+    <string name="shared_via">Shared via the CMU app</string>
+    <string name="no_reviews_available">No reviews available</string>
+    <string name="recent">Recent</string>
+    <string name="highest_rating">Highest Rating</string>
+    <string name="lowest_rating">Lowest Rating</string>
+    <string name="address">Address</string>
+    <string name="rating">Rating</string>
+    <string name="leaderboard_position">Leaderboard Position</string>
+    <string name="english">English</string>
+    <string name="portuguese">Portuguese</string>
+    <string name="closest_restaurant">Closest Restaurant</string>
+    <string name="home_screen_title">Home Screen</string>
+    <string name="maps_screen_title">Maps</string>
+</resources>
